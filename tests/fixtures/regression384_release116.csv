@@ -1,0 +1,385 @@
+ensembl_id,gene_symbol,symbol_source,mapping_status,symbol_review_required
+ENSSSCG00000036224,,,reference_without_gene_symbol,no
+ENSSSCG00000053053,,,reference_without_gene_symbol,no
+ENSSSCG00000058302,,,reference_without_gene_symbol,no
+ENSSSCG00000063511,,,reference_without_gene_symbol,no
+ENSSSCG00000038719,,,reference_without_gene_symbol,no
+ENSSSCG00000031037,,,reference_without_gene_symbol,no
+ENSSSCG00000048391,,,reference_without_gene_symbol,no
+ENSSSCG00000041880,,,reference_without_gene_symbol,no
+ENSSSCG00000046518,,,reference_without_gene_symbol,no
+ENSSSCG00000037358,SAA3,NCBI Gene,named_pig_gene,no
+ENSSSCG00000035443,,,reference_without_gene_symbol,no
+ENSSSCG00000006286,SELE,NCBI Gene,named_pig_gene,no
+ENSSSCG00000056525,,,reference_without_gene_symbol,no
+ENSSSCG00000002749,HP,NCBI Gene,named_pig_gene,no
+ENSSSCG00000031640,LOC100624077,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000054693,H2AC4,NCBI Gene,named_pig_gene,no
+ENSSSCG00000060584,,,reference_without_gene_symbol,no
+ENSSSCG00000039214,IL1B,NCBI Gene,named_pig_gene,no
+ENSSSCG00000035736,CCL24,NCBI Gene,named_pig_gene,no
+ENSSSCG00000030300,MT-2B,NCBI Gene,named_pig_gene,yes
+ENSSSCG00000039102,,,reference_without_gene_symbol,no
+ENSSSCG00000022258,LOC100512873,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000061605,,,reference_without_gene_symbol,no
+ENSSSCG00000055070,,,reference_without_gene_symbol,no
+ENSSSCG00000033457,LOC100516039,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000060276,LOC100525396,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000035293,IGF2,NCBI Gene,named_pig_gene,no
+ENSSSCG00000059531,,,reference_without_gene_symbol,no
+ENSSSCG00000015662,C4BPA,NCBI Gene,named_pig_gene,no
+ENSSSCG00000031292,,,reference_without_gene_symbol,no
+ENSSSCG00000025644,CD1.1,NCBI Gene,named_pig_gene,yes
+ENSSSCG00000014540,FTH1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000032419,,,reference_without_gene_symbol,no
+ENSSSCG00000036983,,,reference_without_gene_symbol,no
+ENSSSCG00000056654,,,reference_without_gene_symbol,no
+ENSSSCG00000028674,,,reference_without_gene_symbol,no
+ENSSSCG00000009672,SCARA5,NCBI Gene,named_pig_gene,no
+ENSSSCG00000035675,TMT1A,NCBI Gene,named_pig_gene,no
+ENSSSCG00000028944,LOC100620627,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000055724,LOC100125542,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000060149,,,reference_without_gene_symbol,no
+ENSSSCG00000006588,S100A9,NCBI Gene,named_pig_gene,no
+ENSSSCG00000017814,LIAT1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000061957,CD36,NCBI Gene,named_pig_gene,no
+ENSSSCG00000009239,LOC100524999,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000039880,LOC100520308,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000037913,,,reference_without_gene_symbol,no
+ENSSSCG00000010893,CFH,NCBI Gene,named_pig_gene,no
+ENSSSCG00000061705,,,reference_without_gene_symbol,no
+ENSSSCG00000024759,CX3CL1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000061701,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000006350,FCGR2B,NCBI Gene,named_pig_gene,no
+ENSSSCG00000005453,TXN,NCBI Gene,named_pig_gene,no
+ENSSSCG00000010370,ANXA8,NCBI Gene,named_pig_gene,no
+ENSSSCG00000001455,SLA-DRB1,NCBI Gene,named_pig_gene,yes
+ENSSSCG00000051851,,,reference_without_gene_symbol,no
+ENSSSCG00000029414,FCN1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000058753,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000057861,,,reference_without_gene_symbol,no
+ENSSSCG00000004071,CNKSR3,NCBI Gene,named_pig_gene,no
+ENSSSCG00000030088,LOC100620339,NCBI Gene,locus_symbol_only,yes
+ENSSSCG00000037735,HCAR2,NCBI Gene,named_pig_gene,no
+ENSSSCG00000008769,LOC100520753,NCBI Gene,locus_symbol_only,yes
+ENSSSCG00000003079,PVR,NCBI Gene,named_pig_gene,no
+ENSSSCG00000063583,,,reference_without_gene_symbol,no
+ENSSSCG00000058407,,,reference_without_gene_symbol,no
+ENSSSCG00000056262,,,reference_without_gene_symbol,no
+ENSSSCG00000013556,ADGRE1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000013714,,,reference_without_gene_symbol,no
+ENSSSCG00000009422,TSC22D1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000016184,LOC100124654,NCBI Gene,locus_symbol_only,yes
+ENSSSCG00000024791,CD59,NCBI Gene,named_pig_gene,no
+ENSSSCG00000001456,SLA-DQA,NCBI Gene,named_pig_gene,yes
+ENSSSCG00000034286,LOC102165510,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000008240,SH2D6,NCBI Gene,named_pig_gene,no
+ENSSSCG00000038667,,,reference_without_gene_symbol,no
+ENSSSCG00000026210,FCRL5,NCBI Gene,named_pig_gene,no
+ENSSSCG00000028203,INHCA,NCBI Gene,named_pig_gene,no
+ENSSSCG00000015545,GLUL,NCBI Gene,named_pig_gene,no
+ENSSSCG00000055554,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000031741,RRM2,NCBI Gene,named_pig_gene,no
+ENSSSCG00000022236,FOLR3,NCBI Gene,named_pig_gene,yes
+ENSSSCG00000012071,IGSF5,NCBI Gene,named_pig_gene,no
+ENSSSCG00000056250,,,reference_without_gene_symbol,no
+ENSSSCG00000040707,RASEF,NCBI Gene,named_pig_gene,no
+ENSSSCG00000034743,CETN4,NCBI Gene,named_pig_gene,no
+ENSSSCG00000021656,,,reference_without_gene_symbol,no
+ENSSSCG00000012202,GK,NCBI Gene,named_pig_gene,no
+ENSSSCG00000015664,CD55,NCBI Gene,named_pig_gene,no
+ENSSSCG00000013100,LOC100524972,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000034555,CLECL1,NCBI Gene,named_pig_gene,yes
+ENSSSCG00000016215,LOC100158003,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000000640,LOC100523789,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000039731,GLRX,NCBI Gene,named_pig_gene,yes
+ENSSSCG00000016548,PODXL,NCBI Gene,named_pig_gene,no
+ENSSSCG00000057673,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000039222,BASP1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000063587,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000034914,CD163L1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000017920,CXCL16,NCBI Gene,named_pig_gene,no
+ENSSSCG00000036743,LOC106507518,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000052508,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000063417,MAST4,UniProt,named_pig_gene,no
+ENSSSCG00000017164,TIMP2,NCBI Gene,named_pig_gene,no
+ENSSSCG00000000563,IRAG2,NCBI Gene,named_pig_gene,yes
+ENSSSCG00000051466,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000007435,PLTP,NCBI Gene,named_pig_gene,no
+ENSSSCG00000055564,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000058031,,,reference_without_gene_symbol,no
+ENSSSCG00000009240,PLAC8,NCBI Gene,named_pig_gene,no
+ENSSSCG00000031150,,,reference_without_gene_symbol,no
+ENSSSCG00000012126,GPM6B,NCBI Gene,named_pig_gene,no
+ENSSSCG00000033189,,NCBI Gene,multiple_symbols_review,yes
+ENSSSCG00000054652,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000061752,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000029596,,,reference_without_gene_symbol,no
+ENSSSCG00000055147,,,reference_without_gene_symbol,no
+ENSSSCG00000061621,PBX1,UniProt,named_pig_gene,no
+ENSSSCG00000013380,NUCB2,NCBI Gene,named_pig_gene,no
+ENSSSCG00000055844,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000059775,LOC100624191,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000059499,,,reference_without_gene_symbol,no
+ENSSSCG00000046579,,,reference_without_gene_symbol,no
+ENSSSCG00000007847,,,reference_without_gene_symbol,no
+ENSSSCG00000012257,MAOA,NCBI Gene,named_pig_gene,no
+ENSSSCG00000046603,,,reference_without_gene_symbol,no
+ENSSSCG00000054702,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000028004,RIN2,NCBI Gene,named_pig_gene,no
+ENSSSCG00000045982,,,reference_without_gene_symbol,no
+ENSSSCG00000011147,AKR1C1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000061568,,,reference_without_gene_symbol,no
+ENSSSCG00000023467,LOC100510917,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000036274,UGT1A6,NCBI Gene,named_pig_gene,no
+ENSSSCG00000010077,IGLL1,NCBI Gene,named_pig_gene,yes
+ENSSSCG00000054097,,,reference_without_gene_symbol,no
+ENSSSCG00000050604,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000062479,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000007336,NNAT,NCBI Gene,named_pig_gene,no
+ENSSSCG00000052834,,,reference_without_gene_symbol,no
+ENSSSCG00000053444,,,reference_without_gene_symbol,no
+ENSSSCG00000038144,,,reference_without_gene_symbol,no
+ENSSSCG00000039217,LOC110258535,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000034087,,,reference_without_gene_symbol,no
+ENSSSCG00000049691,,,reference_without_gene_symbol,no
+ENSSSCG00000042601,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000061277,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000035960,,,reference_without_gene_symbol,no
+ENSSSCG00000016183,LOC100515345,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000036948,IGFN1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000028461,SIRPA,NCBI Gene,named_pig_gene,no
+ENSSSCG00000005457,LPAR1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000038594,SDC4,NCBI Gene,named_pig_gene,no
+ENSSSCG00000040016,ADGRE4,NCBI Gene,named_pig_gene,yes
+ENSSSCG00000010770,KNDC1,UniProt,named_pig_gene,no
+ENSSSCG00000054384,RAPGEF5,UniProt,named_pig_gene,no
+ENSSSCG00000009338,FRY,NCBI Gene,named_pig_gene,no
+ENSSSCG00000061754,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000049524,LOC100525572,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000037142,CRIP1,NCBI Gene,named_pig_gene,yes
+ENSSSCG00000060506,,,reference_without_gene_symbol,no
+ENSSSCG00000015565,C9H1orf21,NCBI Gene,named_pig_gene,no
+ENSSSCG00000052253,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000040829,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000037541,LOC102158693,NCBI Gene,locus_symbol_only,yes
+ENSSSCG00000059404,MT1E,NCBI Gene,named_pig_gene,yes
+ENSSSCG00000015810,HTRA4,UniProt,named_pig_gene,no
+ENSSSCG00000040522,,,reference_without_gene_symbol,no
+ENSSSCG00000033183,MCEMP1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000011875,PARP15,NCBI Gene,named_pig_gene,no
+ENSSSCG00000053956,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000005398,LOC110255172,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000037422,LOC110260995,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000043455,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000003954,CFAP144,NCBI Gene,named_pig_gene,no
+ENSSSCG00000028717,ROPN1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000063471,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000047986,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000008147,FHL2,NCBI Gene,named_pig_gene,no
+ENSSSCG00000038418,CLEC4E,NCBI Gene,named_pig_gene,no
+ENSSSCG00000059588,,,reference_without_gene_symbol,no
+ENSSSCG00000003048,LOC100737180,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000042522,KNL1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000062521,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000035909,ERICH2,UniProt,named_pig_gene,no
+ENSSSCG00000014997,LOC100522887,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000041978,,,reference_without_gene_symbol,no
+ENSSSCG00000010734,OAT,NCBI Gene,named_pig_gene,no
+ENSSSCG00000051034,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000052612,,,reference_without_gene_symbol,no
+ENSSSCG00000037487,LOC100520329,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000059862,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000037376,MXRA7,NCBI Gene,named_pig_gene,no
+ENSSSCG00000058289,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000014235,SNCAIP,UniProt,named_pig_gene,no
+ENSSSCG00000036618,FCGR3A,NCBI Gene,named_pig_gene,no
+ENSSSCG00000008898,HOPX,NCBI Gene,named_pig_gene,no
+ENSSSCG00000051873,LOC100525275,NCBI Gene,locus_symbol_only,yes
+ENSSSCG00000026653,LOC100515653,NCBI Gene,locus_symbol_only,yes
+ENSSSCG00000000194,LOC100127131,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000054111,,,reference_without_gene_symbol,no
+ENSSSCG00000023584,,,reference_without_gene_symbol,no
+ENSSSCG00000032946,HMGN5,NCBI Gene,named_pig_gene,no
+ENSSSCG00000060797,,,reference_without_gene_symbol,no
+ENSSSCG00000011851,MUC20,NCBI Gene,named_pig_gene,no
+ENSSSCG00000033805,LOC100154821,NCBI Gene,locus_symbol_only,yes
+ENSSSCG00000008137,LIMS1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000051171,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000003781,,,reference_without_gene_symbol,no
+ENSSSCG00000000636,LY49,NCBI Gene,named_pig_gene,no
+ENSSSCG00000055468,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000008383,AHSA2,NCBI Gene,named_pig_gene,no
+ENSSSCG00000023320,CYP3A22,NCBI Gene,named_pig_gene,no
+ENSSSCG00000004180,VNN3,NCBI Gene,named_pig_gene,no
+ENSSSCG00000015405,LOC100511343,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000042913,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000037565,,,reference_without_gene_symbol,no
+ENSSSCG00000032591,LOC102161418,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000058598,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000050979,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000004520,MAPK4,UniProt,named_pig_gene,no
+ENSSSCG00000061658,,,reference_without_gene_symbol,no
+ENSSSCG00000016475,,,reference_without_gene_symbol,no
+ENSSSCG00000028635,LOC100620992,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000055398,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000056851,ERGIC1,UniProt,named_pig_gene,no
+ENSSSCG00000053662,NRXN1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000026402,LOC100522787,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000004179,VNN2,NCBI Gene,named_pig_gene,no
+ENSSSCG00000030882,LST1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000004096,LOC100521998,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000044736,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000052111,,,reference_without_gene_symbol,no
+ENSSSCG00000061089,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000033739,,,reference_without_gene_symbol,no
+ENSSSCG00000058658,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000003090,NECTIN2,NCBI Gene,named_pig_gene,no
+ENSSSCG00000010044,,,reference_without_gene_symbol,no
+ENSSSCG00000060991,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000024000,EFCC1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000059296,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000053058,LOC100520680,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000047073,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000041827,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000006376,LOC100156074,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000042842,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000059843,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000024568,LOC110260994,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000035525,,,reference_without_gene_symbol,no
+ENSSSCG00000056574,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000022345,CHN1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000040973,HYDIN,UniProt,named_pig_gene,no
+ENSSSCG00000058255,,,reference_without_gene_symbol,no
+ENSSSCG00000057934,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000060025,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000022925,SLC2A3,NCBI Gene,named_pig_gene,no
+ENSSSCG00000020967,CD300H,NCBI Gene,named_pig_gene,no
+ENSSSCG00000050522,,,reference_without_gene_symbol,no
+ENSSSCG00000033933,KIR2DL1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000015802,FAM149A,NCBI Gene,named_pig_gene,no
+ENSSSCG00000043719,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000024696,CCNYL1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000023127,CTRB2,NCBI Gene,named_pig_gene,no
+ENSSSCG00000028695,TMSB15A,NCBI Gene,named_pig_gene,no
+ENSSSCG00000042409,,,reference_without_gene_symbol,no
+ENSSSCG00000046385,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000042524,,,reference_without_gene_symbol,no
+ENSSSCG00000034853,,,reference_without_gene_symbol,no
+ENSSSCG00000054189,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000044512,CD200R1L,NCBI Gene,named_pig_gene,no
+ENSSSCG00000052117,,NCBI Gene,multiple_symbols_review,yes
+ENSSSCG00000051274,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000014233,LOC100525452,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000060863,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000017643,SEPTIN4,NCBI Gene,named_pig_gene,no
+ENSSSCG00000038991,S100A13,NCBI Gene,named_pig_gene,no
+ENSSSCG00000016119,RAPH1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000003965,CCDC30,NCBI Gene,named_pig_gene,no
+ENSSSCG00000015876,CCDC148,NCBI Gene,named_pig_gene,no
+ENSSSCG00000045323,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000033537,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000014800,IL18BP,NCBI Gene,named_pig_gene,yes
+ENSSSCG00000015083,FXYD6,NCBI Gene,named_pig_gene,no
+ENSSSCG00000033089,LOC110255360,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000062999,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000004410,,,reference_without_gene_symbol,no
+ENSSSCG00000015383,RAPGEF5,UniProt,named_pig_gene,no
+ENSSSCG00000058709,LOC100155195,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000004572,LOC100738739,NCBI Gene,locus_symbol_only,yes
+ENSSSCG00000039758,,,reference_without_gene_symbol,no
+ENSSSCG00000056226,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000021343,ZEB2,UniProt,named_pig_gene,no
+ENSSSCG00000058182,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000001782,ABHD17C,NCBI Gene,named_pig_gene,no
+ENSSSCG00000012452,SH3BGRL,NCBI Gene,named_pig_gene,no
+ENSSSCG00000014242,,,reference_without_gene_symbol,no
+ENSSSCG00000026302,MKI67,NCBI Gene,named_pig_gene,no
+ENSSSCG00000007978,,NCBI Gene,multiple_symbols_review,yes
+ENSSSCG00000039476,LOC102159510,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000052443,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000034167,SLC5A3,NCBI Gene,named_pig_gene,no
+ENSSSCG00000060649,,,reference_without_gene_symbol,no
+ENSSSCG00000045985,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000054557,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000063023,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000049849,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000045636,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000041864,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000036851,LOC102161330,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000051508,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000052350,,,reference_without_gene_symbol,no
+ENSSSCG00000026217,LOC100519314,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000060580,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000044205,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000050621,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000000659,OVOS1,NCBI Gene,named_pig_gene,yes
+ENSSSCG00000061116,LOC110261221,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000012101,LOC100154011,NCBI Gene,locus_symbol_only,yes
+ENSSSCG00000009498,LOC100738425,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000014812,FOLR2,NCBI Gene,named_pig_gene,no
+ENSSSCG00000007644,LOC110255267,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000049805,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000036622,LOC110260316,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000059852,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000048143,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000048426,,,reference_without_gene_symbol,no
+ENSSSCG00000058521,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000011294,GASK1A,NCBI Gene,named_pig_gene,no
+ENSSSCG00000060851,,,reference_without_gene_symbol,no
+ENSSSCG00000006581,S100A16,NCBI Gene,named_pig_gene,no
+ENSSSCG00000059465,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000004207,,,reference_without_gene_symbol,no
+ENSSSCG00000051057,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000034739,,,reference_without_gene_symbol,no
+ENSSSCG00000008576,DTNB,NCBI Gene,named_pig_gene,no
+ENSSSCG00000016543,EXOC4,NCBI Gene,named_pig_gene,no
+ENSSSCG00000058854,C6H19orf33,NCBI Gene,named_pig_gene,no
+ENSSSCG00000044377,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000015390,ABCB1,NCBI Gene,named_pig_gene,no
+ENSSSCG00000003236,SIGLEC5,NCBI Gene,named_pig_gene,no
+ENSSSCG00000046677,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000057494,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000050944,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000041631,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000025485,C4H1orf162,NCBI Gene,named_pig_gene,no
+ENSSSCG00000013788,LOC100516957,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000011967,,,reference_without_gene_symbol,no
+ENSSSCG00000034284,LOC100515837,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000053803,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000054996,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000034469,LOC100627648,NCBI Gene,locus_symbol_only,yes
+ENSSSCG00000061649,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000046815,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000047910,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000024860,LOC102159834,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000052556,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000049934,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000001612,LOC100737927,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000056698,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000006262,RGS20,NCBI Gene,named_pig_gene,no
+ENSSSCG00000027124,,,reference_without_gene_symbol,no
+ENSSSCG00000052990,,,reference_without_gene_symbol,no
+ENSSSCG00000022331,FGF13,NCBI Gene,named_pig_gene,no
+ENSSSCG00000056029,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000003047,CEACAM21,UniProt,named_pig_gene,no
+ENSSSCG00000056711,,NCBI Gene,multiple_symbols_review,yes
+ENSSSCG00000006932,CLCA4,NCBI Gene,named_pig_gene,no
+ENSSSCG00000006344,C4H1orf226,NCBI Gene,named_pig_gene,no
+ENSSSCG00000059214,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000032953,MRLN,NCBI Gene,named_pig_gene,no
+ENSSSCG00000036052,,,reference_without_gene_symbol,no
+ENSSSCG00000049063,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000012627,AKAP17B,NCBI Gene,named_pig_gene,no
+ENSSSCG00000016093,AOX2,NCBI Gene,named_pig_gene,no
+ENSSSCG00000058363,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000048207,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000031242,LOC110260749,NCBI Gene,locus_symbol_only,yes
+ENSSSCG00000060818,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000040377,FCER2,NCBI Gene,named_pig_gene,no
+ENSSSCG00000049811,,,unnamed_ensembl_gene_model,no
+ENSSSCG00000061723,,,reference_without_gene_symbol,no
+ENSSSCG00000002400,SAMD15,NCBI Gene,named_pig_gene,no
+ENSSSCG00000033721,LOC102158035,NCBI Gene,locus_symbol_only,no
+ENSSSCG00000054992,,,reference_without_gene_symbol,no
+ENSSSCG00000050221,,,unnamed_ensembl_gene_model,no

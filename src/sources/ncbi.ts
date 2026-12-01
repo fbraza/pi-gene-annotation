@@ -5,18 +5,12 @@
  * ID, and merged identifiers (`currentid`) are followed with cycle protection.
  * Withdrawn records without a replacement are not naming evidence.
  *
- * Rate limit: NCBI allows ~3 requests/second per IP without an API key; the
- * shared limiter in index/annotate enforces this process-wide, retries included.
- *
- * Base URL overridable via GENE_ANNOTATION_NCBI_URL for tests.
+ * Rate limit: NCBI allows ~3 requests/second per IP without an API key; the shared NCBI limiter
+ * enforces 2.5/s process-wide, retries included.
  */
 
-import type { FetchService } from './http.ts'
-import type { SpeciesConfig } from './species.ts'
-
-// The env override replaces the origin only; the eutils path is part of the contract.
-const NCBI_ORIGIN = process.env.GENE_ANNOTATION_NCBI_URL ?? 'https://eutils.ncbi.nlm.nih.gov'
-export const NCBI_EUTILS = `${NCBI_ORIGIN}/entrez/eutils`
+import type { FetchService } from '../http.ts'
+import type { Species } from '../species.ts'
 
 const MAX_UIDS_PER_REQUEST = 100
 
@@ -53,7 +47,7 @@ interface RawNcbiRecord {
 	organism?: string | { scientificname?: string; taxid?: string | number }
 }
 
-export async function esummaryGenes(svc: FetchService, uids: string[], species: SpeciesConfig): Promise<NcbiEvidence> {
+export async function esummaryGenes(svc: FetchService, uids: string[], species: Species): Promise<NcbiEvidence> {
 	const all = new Map<string, NcbiRecord>()
 	const excluded = new Map<string, string>()
 	const mergedInto = new Map<string, string>()
@@ -88,11 +82,11 @@ export async function esummaryGenes(svc: FetchService, uids: string[], species: 
 async function fetchBatch(
 	svc: FetchService,
 	uids: string[],
-	species: SpeciesConfig,
+	species: Species,
 	all: Map<string, NcbiRecord>,
 	excluded: Map<string, string>,
 ): Promise<boolean> {
-	const url = `${NCBI_EUTILS}/esummary.fcgi?db=gene&retmode=json&id=${uids.join(',')}`
+	const url = `${svc.endpoints.ncbi}/entrez/eutils/esummary.fcgi?db=gene&retmode=json&id=${uids.join(',')}`
 	const outcome = await svc.fetch({ source: 'ncbi', method: 'GET', url, headers: { Accept: 'application/json' }, expect: 'json', maxAgeHours: 24 })
 	if (outcome.state === 'failed') return false
 
@@ -112,7 +106,8 @@ async function fetchBatch(
 			excluded.set(uid, `taxon ${taxonId} (${organism}) does not match ${species.ncbiTaxonId}`)
 			continue
 		}
-		if (taxonId === null && organism && !organism.toLowerCase().includes(species.key.split('_')[0])) {
+		// Without a taxon ID, the scientific name must match (sus_scrofa -> "sus scrofa").
+		if (taxonId === null && organism && !organism.toLowerCase().includes(species.ensemblName.replace(/_/g, ' '))) {
 			excluded.set(uid, `organism '${organism}' does not look like ${species.label}`)
 			continue
 		}

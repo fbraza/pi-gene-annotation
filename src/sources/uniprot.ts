@@ -5,14 +5,10 @@
  * symbol assignment. Active entries are asserted against the species' taxon
  * ID. Results are mapped by accession, never by response position; accessions
  * the query does not resolve remain unmatched rather than "nonexistent".
- *
- * Base URL overridable via GENE_ANNOTATION_UNIPROT_URL for tests.
  */
 
-import type { FetchService } from './http.ts'
-import type { SpeciesConfig } from './species.ts'
-
-export const UNIPROT_REST = process.env.GENE_ANNOTATION_UNIPROT_URL ?? 'https://rest.uniprot.org'
+import type { FetchService } from '../http.ts'
+import type { Species } from '../species.ts'
 
 const MAX_ACC_PER_QUERY = 50
 const PAGE_SIZE = 500
@@ -42,7 +38,7 @@ export interface UniprotEvidence {
 	wrongTaxon: Map<string, string>
 }
 
-export async function searchByAccessions(svc: FetchService, accessions: string[], species: SpeciesConfig): Promise<UniprotEvidence> {
+export async function searchByAccessions(svc: FetchService, accessions: string[], species: Species): Promise<UniprotEvidence> {
 	const entries = new Map<string, UniprotEntry>()
 	const failedAccessions = new Set<string>()
 	const unmatched = new Set<string>()
@@ -52,7 +48,7 @@ export async function searchByAccessions(svc: FetchService, accessions: string[]
 	for (let i = 0; i < unique.length; i += MAX_ACC_PER_QUERY) {
 		const batch = unique.slice(i, i + MAX_ACC_PER_QUERY)
 		const query = `accession:(${batch.join(' OR ')})`
-		const baseUrl = `${UNIPROT_REST}/uniprotkb/search?query=${encodeURIComponent(query)}&format=json&size=${PAGE_SIZE}`
+		const baseUrl = `${svc.endpoints.uniprot}/uniprotkb/search?query=${encodeURIComponent(query)}&format=json&size=${PAGE_SIZE}`
 		const parsed: unknown[] = []
 		let failed = false
 		let url: string | null = baseUrl
