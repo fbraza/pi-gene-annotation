@@ -9,13 +9,13 @@ Requires Pi **1.7 or later** and Node.js **22.19.0 or later**.
 Install for Pi with:
 
 ```bash
-pi install /path/to/pi-gene-annotation
+pi install git:github.com/fbraza/pi-gene-annotation
 ```
 
 Or load it for one session without changing your settings:
 
 ```bash
-pi -e /path/to/pi-gene-annotation
+pi -e git:github.com/fbraza/pi-gene-annotation
 ```
 
 No API keys are needed.
